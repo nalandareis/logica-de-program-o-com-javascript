@@ -1,0 +1,72 @@
+outputs
+alert() é um alerta do javascript , é ua função que não retorna nada ela apenas mostra um alerta na tela
+
+console.log() ele não fica visivel para o usuario final, apenas a nivel de programação 
+
+document.write() ele escrve na tela
+
+
+input
+prompt() mostra na tela uma mensagem para o usuario e um campo para o usuario digitar
+
+Variaveis
+var numero = 10
+no python não precisamos definir o nome "var" apenas atribuir um nome igual o valor que queremos 
+
+exemplo de uso 
+var numero =10
+numero * 10
+o resultado será 100
+
+const variavel pode mudar a qualquer momento , constante não , ela armazena apenas um valor, ou seja se eu tenho um valor que precisa ou pode ser alterado então fazemos em uma variavel agora se quero um valor que não pode ser nunca modificado usa-se uma const
+a const sereve para guaradar dados sensiveis por exemplo
+
+PROMPT que é o input em python
+exemplo de prompt
+var nome = prompt("Qual é o seu nome?");
+alert("Olá, " + nome + "!");
+
+o prompt so recebe valores do tipo string se vc quiser utilizar numeros 
+Se você quiser um número, precisa converter:
+let idade = Number(prompt("Digite sua idade:"));
+alert("Você tem " + idade + " anos.");
+
+ou então utilizar parseFloat ou parseInt
+
+
+depois que o usuario escrever o nome, ira aparecer na tela
+var nome = prompt("Digite seu nome.")
+document.write(nome);
+
+- a variavel também pode receber valores logicos tipo
+ var a = 10 > 20 isso seria um valor boleano onde so existe a resposta de sim ou não
+
+ CONDICIONAIS
+ as condicionais são as mesmas do python if ou else 
+ elas são feitas assim:
+ if (condição){
+
+  else{
+
+  }
+
+ }
+
+
+ variavel do tipo arrys
+  var fruteira = ["banana", "uva", "pera"]
+fruteira[2]  esse comando exibira oque estiver escrito na parte 2
+
+além do arrys tem uma outra variavel para armazenar um objeto, exemplo para armazenar uma pessoa
+
+var pessoa = {}
+var pessoa = {nome: "maria", idade:28, programadora: false} 
+
+os objetos utilizam : ao invés de =
+
+se eu quiser ver oque tem dentro da variavel pessoa o programa ira imprimir 
+idade : 28
+nome : maria
+programadora : false
+
+se diigtarmos pessoa.nome o programa ira retornar 'maria'
